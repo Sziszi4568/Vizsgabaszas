@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="hu" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LogiNet – Logisztika, raktározás, szállításkövetés</title>
+  <meta name="description" content="A LogiNet budapesti logisztikai és raktározási vállalat: áruszállítás, készletkezelés, csomagolás és valós idejű szállításkövetés négy telephelyen.">
+  <meta name="theme-color" content="#0b1b33">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/demo-data.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#tartalom">Ugrás a tartalomra</a>
+
+  <!-- ============ FEJLÉC ============ -->
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#top" aria-label="LogiNet – kezdőlap">
+        <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="2" y="2" width="36" height="36" rx="10" fill="#ff7a1a"/>
+          <path d="M11 13v14h9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M23 27V13l7 14V13" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Logi<strong>Net</strong></span>
+      </a>
+
+      <nav id="menu" class="menu" aria-label="Fő navigáció">
+        <ul>
+          <li><a href="#rolunk">Rólunk</a></li>
+          <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+          <li><a href="#telephelyek">Telephelyek</a></li>
+          <li><a href="#projekt">LogiNet 2030</a></li>
+          <li><a href="#csapat">Csapat</a></li>
+          <li><a href="#kapcsolat">Kapcsolat</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="#kovetes">Szállítmánykövetés</a>
+      </nav>
+
+      <button class="nav-toggle" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="tartalom">
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-text reveal">
+          <span class="eyebrow">Áruszállítás · Raktározás · Csomagolás</span>
+          <h1>Áru, ami <span class="accent">időben</span> odaér.</h1>
+          <p class="lead">
+            Kis- és nagyipari, valamint kereskedelmi partnereinknek szállítunk, raktározunk és csomagolunk –
+            négy telephelyen, valós idejű adatokkal. Minden szállítmány útját percre pontosan követheted.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#kovetes">Szállítmány követése</a>
+            <a class="btn btn-ghost" href="#szolgaltatasok">Szolgáltatásaink</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong data-count="320">320</strong><span>munkatárs</span></li>
+            <li><strong data-count="4">4</strong><span>telephely</span></li>
+            <li><strong>0–24</strong><span>diszpécserszolgálat</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-card reveal">
+          <div class="hero-card-head">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4-9 4-9-4zm0 0v10l9 4m-9-14l9 4m0 10l9-4V7m-9 14V11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            <h2>Hol tart a szállítmányom?</h2>
+          </div>
+          <form id="hero-track" class="track-form" novalidate>
+            <label class="sr-only" for="hero-code">Szállítmányazonosító</label>
+            <input id="hero-code" name="code" type="text" placeholder="pl. LN-2030-0001" autocomplete="off" spellcheck="false" maxlength="12">
+            <button class="btn btn-primary" type="submit">Követés</button>
+          </form>
+          <p class="hint">Próbáld ki:
+            <button type="button" class="chip demo-code">LN-2030-0001</button>
+            <button type="button" class="chip demo-code">LN-2030-0003</button>
+          </p>
+          <div class="hero-route" aria-hidden="true">
+            <span class="route-dot"></span>
+            <span class="route-line"><span class="truck"></span></span>
+            <span class="route-dot end"></span>
+          </div>
+          <div class="hero-route-labels" aria-hidden="true"><span>Budapest Kelenföld</span><span>Győr</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RÓLUNK ============ -->
+    <section class="section" id="rolunk">
+      <div class="container about-grid">
+        <div class="reveal">
+          <span class="eyebrow">Rólunk</span>
+          <h2>Megbízható logisztika, valós idejű adatokkal</h2>
+          <p>
+            A LogiNet közepes méretű, budapesti székhelyű logisztikai és raktározási vállalat. 320 munkatársunk
+            négy telephelyen dolgozik azon, hogy partnereink áruja biztonságban és időben érkezzen meg.
+          </p>
+          <p>
+            Működésünk lelke a valós idejű adatáramlás: a szállítmányok követése, a raktári készletek
+            nyilvántartása és a diszpécserek munkája egyetlen, egységes informatikai rendszerre épül.
+          </p>
+          <ul class="checklist">
+            <li>Valós idejű készlet- és szállítmánynyilvántartás</li>
+            <li>Ügyfélportál a szállítási partnereknek</li>
+            <li>Éjszakai automatikus adatmentés</li>
+          </ul>
+        </div>
+        <div class="about-card reveal">
+          <div class="metric"><strong>4</strong><span>telephely Budapesten és Dunaújvárosban</span></div>
+          <div class="metric"><strong>115</strong><span>kézi vonalkód-szkenner a raktárakban</span></div>
+          <div class="metric"><strong>2</strong><span>raktár: Budapest Kelenföld és Dunaújváros</span></div>
+          <div class="metric"><strong>0–24</strong><span>diszpécserszolgálat a központi irodában</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SZOLGÁLTATÁSOK ============ -->
+    <section class="section section-alt" id="szolgaltatasok">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Szolgáltatások</span>
+          <h2>Az áru teljes útja egy kézben</h2>
+          <p>A bevételezéstől a kézbesítésig minden lépést mi végzünk – és minden lépés látszik az ügyfélportálon.</p>
+        </div>
+        <div class="cards">
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h11v9H2zM13 10h4l3 3v3h-7zM6 19a2 2 0 100-4 2 2 0 000 4zm11 0a2 2 0 100-4 2 2 0 000 4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Áruszállítás</h3>
+            <p>Belföldi szállítás ipari és kereskedelmi partnereknek, saját diszpécserszolgálattal.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21V9l9-5 9 5v12M7 21v-7h10v7M7 17h10" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Raktározás</h3>
+            <p>Kelenföldi logisztikai központ és dunaújvárosi raktárbázis, vonalkódos nyilvántartással.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10M18 16l2 2 3-3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Készletkezelés</h3>
+            <p>Naprakész készletadatok a raktárirányítási rendszerből, bármikor lekérdezhetően.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10M7.5 5l9 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Csomagolás</h3>
+            <p>Komissiózás, címkézés és szállításra kész csomagolás közvetlenül a raktárban.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12zm0-9a3 3 0 100-6 3 3 0 000 6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></div>
+            <h3>Valós idejű követés</h3>
+            <p>A szkennerek és terminálok adatai azonnal megjelennek a szállítmány idővonalán.</p>
+          </article>
+          <article class="card reveal">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6zm-3 9l2 2 4-4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <h3>Ügyfélportál</h3>
+            <p>Biztonságos, HTTPS-en elérhető portál a partnereknek az előkészítés és a kiszállítás követéséhez.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ TELEPHELYEK ============ -->
+    <section class="section" id="telephelyek">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Telephelyek</span>
+          <h2>Négy telephely, egy csapat</h2>
+          <p>Budapesti központunkból irányítjuk a szállítást, a raktárakat és a fejlesztést.</p>
+        </div>
+
+        <div class="site-list">
+          <article class="site reveal">
+            <span class="site-code">KI</span>
+            <div>
+              <h3>Központi iroda <small>Budapest VII. kerület</small></h3>
+              <p>Vezetés, Pénzügy, HR, IT és a 0–24-es Diszpécser részleg – innen irányítjuk a cég működését.</p>
+            </div>
+          </article>
+          <article class="site reveal">
+            <span class="site-code">LK</span>
+            <div>
+              <h3>Logisztikai központ <small>Budapest Kelenföld</small></h3>
+              <p>A szállítás és a raktározás operatív központja: raktár, szállításirányítás és irodák.</p>
+            </div>
+          </article>
+          <article class="site reveal">
+            <span class="site-code">FL</span>
+            <div>
+              <h3>Fejlesztési labor <small>Budapest XIV. kerület</small></h3>
+              <p>Kutatás-fejlesztés: itt készülnek a szállításkövető és raktári szoftvereink.</p>
+            </div>
+          </article>
+          <article class="site reveal">
+            <span class="site-code">RB</span>
+            <div>
+              <h3>Raktárbázis <small>Dunaújváros</small></h3>
+              <p>Vidéki raktárbázisunk raktári terminálokkal, vonalkód-olvasókkal és irodával.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SZÁLLÍTMÁNYKÖVETÉS ============ -->
+    <section class="section section-dark" id="kovetes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Ügyfélportál</span>
+          <h2>Szállítmánykövetés</h2>
+          <p>Add meg a szállítmány azonosítóját, és megmutatjuk, hol tart az előkészítés és a kiszállítás.</p>
+        </div>
+
+        <div class="tracker reveal">
+          <form id="track-form" class="track-form" novalidate>
+            <label class="sr-only" for="track-code">Szállítmányazonosító</label>
+            <input id="track-code" name="code" type="text" placeholder="LN-2030-0001" autocomplete="off" spellcheck="false" maxlength="12">
+            <button class="btn btn-primary" type="submit">Követés</button>
+          </form>
+          <p class="hint">Mintaazonosítók:
+            <button type="button" class="chip demo-code">LN-2030-0001</button>
+            <button type="button" class="chip demo-code">LN-2030-0002</button>
+            <button type="button" class="chip demo-code">LN-2030-0003</button>
+            <button type="button" class="chip demo-code">LN-2030-0004</button>
+          </p>
+          <div id="track-result" class="track-result" aria-live="polite" hidden></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ LOGINET 2030 PROJEKT ============ -->
+    <section class="section" id="projekt">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">LogiNet 2030</span>
+          <h2>Egységes, biztonságos informatika</h2>
+          <p>
+            A „LogiNet 2030” projekt a korábban telephelyenként külön működő informatikai rendszereket
+            egységes és biztonságos rendszerbe szervezi.
+          </p>
+        </div>
+
+        <div class="cards cards-goals">
+          <article class="card goal reveal">
+            <span class="goal-no">01</span>
+            <h3>Rendelkezésre állás</h3>
+            <p>Éjszakai automatikus, titkosított mentés, hogy az adatok egy esetleges hiba után is visszaállíthatók legyenek.</p>
+          </article>
+          <article class="card goal reveal">
+            <span class="goal-no">02</span>
+            <h3>Biztonság</h3>
+            <p>Tartományi hitelesítés, jogosultságkezelés és HTTPS-en elérhető, védett ügyfélportál.</p>
+          </article>
+          <article class="card goal reveal">
+            <span class="goal-no">03</span>
+            <h3>Felügyelet és menedzsment</h3>
+            <p>Active Directory, csoportházirendek, központi fájlmegosztás és folyamatos monitorozás.</p>
+          </article>
+          <article class="card goal reveal">
+            <span class="goal-no">04</span>
+            <h3>Üzleti szolgáltatások</h3>
+            <p>Szállításkövető ügyfélportál adatbázissal és saját fejlesztői környezet.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CSAPAT ============ -->
+    <section class="section section-alt" id="csapat">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Csapat</span>
+          <h2>A projekt kivitelezői</h2>
+          <p>A háromfős csapat, amely a projektet megvalósítja.</p>
+        </div>
+        <div class="team">
+          <article class="member reveal">
+            <span class="avatar" aria-hidden="true">NB</span>
+            <h3>Németh Bence</h3>
+            <p class="role">Hálózat &amp; Windows</p>
+            <p>Hálózati eszközök, Active Directory, DNS, DHCP és a Windows szolgáltatások.</p>
+          </article>
+          <article class="member reveal">
+            <span class="avatar alt" aria-hidden="true">SSz</span>
+            <h3>Sághi Szilárd</h3>
+            <p class="role">Linux &amp; mentés</p>
+            <p>Linux szerverek, adatbázis, felügyelet és az éjszakai automatikus mentés.</p>
+          </article>
+          <article class="member reveal">
+            <span class="avatar alt2" aria-hidden="true">PB</span>
+            <h3>Pram Bertalan</h3>
+            <p class="role">Web &amp; hálózat</p>
+            <p>A webes alkalmazás és az ügyfélportál fejlesztése, hálózati konfiguráció.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ KAPCSOLAT ============ -->
+    <section class="section" id="kapcsolat">
+      <div class="container contact-grid">
+        <div class="reveal">
+          <span class="eyebrow">Kapcsolat</span>
+          <h2>Beszéljünk a szállítmányaidról</h2>
+          <p>Ajánlatkérés, partneri hozzáférés az ügyfélportálhoz vagy bármilyen kérdés – írj nekünk, egy munkanapon belül válaszolunk.</p>
+          <ul class="contact-list">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-12a7 7 0 0114 0c0 5.8-7 12-7 12zm0-9a3 3 0 100-6 3 3 0 000 6z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              <span><strong>Központi iroda</strong>Budapest, VII. kerület</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <span><strong>Diszpécserszolgálat (0–24)</strong>+36 1 555 2030</span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18v12H3zM3 6l9 7 9-7" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+              <span><strong>E-mail</strong>info@loginet.example</span>
+            </li>
+          </ul>
+        </div>
+
+        <!--
+          Web3Forms: a data-web3forms-key helyére a web3forms.com-on kapott Access Key kerül.
+          A kulcs nyilvános, nyugodtan lehet a HTML-ben; az üzenetek a regisztrált e-mail címre érkeznek.
+        -->
+        <form id="contact-form" class="contact-form reveal"
+              data-web3forms-key="fbefd20b-3d6d-43ad-af29-42ab81f5c96a"
+              data-mailto="nemeth.bence1@students.jedlik.eu" novalidate>
+          <!-- Spamvédelem (honeypot): ember nem látja, a robotok kitöltik -->
+          <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <div class="field">
+            <label for="c-name">Név *</label>
+            <input id="c-name" name="name" type="text" required minlength="2" maxlength="100" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="c-email">E-mail *</label>
+            <input id="c-email" name="email" type="email" required maxlength="150" autocomplete="email">
+          </div>
+          <div class="field field-full">
+            <label for="c-company">Cég</label>
+            <input id="c-company" name="company" type="text" maxlength="150" autocomplete="organization">
+          </div>
+          <div class="field field-full">
+            <label for="c-message">Üzenet *</label>
+            <textarea id="c-message" name="message" rows="5" required minlength="10" maxlength="2000"></textarea>
+          </div>
+          <label class="consent field-full">
+            <input type="checkbox" name="consent" required>
+            <span>Hozzájárulok, hogy a LogiNet a megadott adataimat a megkeresés megválaszolásához kezelje.</span>
+          </label>
+          <div class="field-full form-actions">
+            <button class="btn btn-primary" type="submit">Üzenet küldése</button>
+            <p id="contact-status" class="form-status" role="status"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ LÁBLÉC ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <a class="logo logo-light" href="#top">
+          <svg class="logo-mark" viewBox="0 0 40 40" aria-hidden="true">
+            <rect x="2" y="2" width="36" height="36" rx="10" fill="#ff7a1a"/>
+            <path d="M11 13v14h9" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M23 27V13l7 14V13" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span>Logi<strong>Net</strong></span>
+        </a>
+        <p>Logisztika és raktározás Budapestről, négy telephelyen.</p>
+      </div>
+      <div>
+        <h4>Oldal</h4>
+        <ul>
+          <li><a href="#szolgaltatasok">Szolgáltatások</a></li>
+          <li><a href="#telephelyek">Telephelyek</a></li>
+          <li><a href="#kovetes">Szállítmánykövetés</a></li>
+          <li><a href="#kapcsolat">Kapcsolat</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Telephelyek</h4>
+        <ul>
+          <li>KI – Budapest VII. kerület</li>
+          <li>LK – Budapest Kelenföld</li>
+          <li>FL – Budapest XIV. kerület</li>
+          <li>RB – Dunaújváros</li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>© <span id="year">2026</span> LogiNet. Vizsgaprojekt – LogiNet 2030.</span>
+    </div>
+  </footer>
+</body>
+</html>
